@@ -1,0 +1,10 @@
+name: Discord Release Notify
+
+on:
+  release:
+    types: [published]
+
+jobs:
+  notify:
+    uses: AirKyzzZ/organization/.github/workflows/discord-release-notify-call.yml@feat/discord-release-notify
+    secrets: inherit
